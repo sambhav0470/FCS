@@ -2,10 +2,6 @@
 
 This repository contains the practical work for **Fundamentals of Computer Science** (Course Code: **26CSE0107**). The practicals introduce Linux command-line use, C programming tools, operating-system concepts, Git, virtualization, and cloud computing.
 
-## Practical File
-
-[Open the practical file](2610990470_Sambhav.pdf)
-
 ## What You’ll Learn
 
 - Use Ubuntu commands to manage files, directories, users, and system information.
