@@ -1,4 +1,4 @@
-Fundamentals of Computer Science — Practical Work
+## Fundamentals of Computer Science — Practical Work
 
 This repository contains the practical work for **Fundamentals of Computer Science** (Course Code: **26CSE0107**). The practicals introduce Linux command-line use, C programming tools, operating-system concepts, Git, virtualization, and cloud computing.
 
